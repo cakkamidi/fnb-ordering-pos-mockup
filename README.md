@@ -4,7 +4,7 @@ A multi-store F&B ordering system: catalog, per-store inventory, payments, POS s
 
 [![Preview](preview.png)](https://cakkamidi.github.io/fnb-ordering-pos-mockup/)
 
-**[Open the live mockup](https://cakkamidi.github.io/fnb-ordering-pos-mockup/)** · [Full case study](https://cakkamidi.github.io/projects/ordering-platform.html)
+**[Open the interactive mockup](https://cakkamidi.github.io/fnb-ordering-pos-mockup/)**: drag, sort, tick and click through it · [Full case study](https://cakkamidi.github.io/projects/ordering-platform.html)
 
 ## What it shows
 - Payment gateway integration: Revenue Monster
